@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BOOKS | Online Book Store</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <header class="site-header">
+    <nav class="navbar" aria-label="Main navigation">
+      <a href="#home" class="logo">
+        <img src="logo.png" alt="BOOKS logo">
+      </a>
+
+      <input class="menu-check" type="checkbox" id="menu-toggle" aria-label="Toggle navigation">
+      <label class="menu-button" for="menu-toggle" aria-hidden="true"><span></span><span></span><span></span></label>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#categories">Categories</a></li>
+        <li><a href="#best-selling">Best Selling</a></li>
+        <li><a href="#about">About Us</a></li>
+      </ul>
+
+      <div class="auth">
+        <a href="#login">Login</a>
+        <span class="divider" aria-hidden="true"></span>
+        <a href="#signup">Sign-up</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- HERO SECTION -->
+  <main>
+    <section class="hero" id="home">
+      <img class="hero-bg" src="hero-image.jpg" alt="An open book on a wooden table in front of a blurred bookshelf">
+
+      <div class="hero-grid">
+        <div class="hero-text">
+          <span class="eyebrow">By bestseller author</span>
+          <h1>Find your next great read at our online book store</h1>
+          <p class="subtitle">Thousands of titles, from bestsellers to hidden gems, delivered to your door.</p>
+          <a href="#categories" class="btn">Shop now</a>
+        </div>
+
+        <div class="partners">
+          <ul>
+            <li><img src="amazon.png" alt="Amazon"></li>
+            <li><img src="fedex.png" alt="FedEx Express"></li>
+            <li><img src="google-books.png" alt="Google Books"></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+</body>
+</html>
